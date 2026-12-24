@@ -1,0 +1,30 @@
+# Contributing
+
+Thank you for your interest in contributing to FUTMINNA Campus Transit OSS.
+
+## Before you start
+
+- Read the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Check the open issues to see if your idea or bug has already been reported.
+- For a new feature, open a feature request issue first so it can be discussed before work begins.
+
+## Reporting a bug
+
+Use the bug report template. Include clear steps to reproduce the problem, what you expected to happen, and what happened instead.
+
+## Making a change
+
+1. Fork this repository.
+2. Create a branch for your change.
+3. Make one clear change at a time and keep commits small.
+4. Write a commit message that describes what changed.
+5. Test your change before submitting it.
+6. Open a pull request and explain what the change does and why.
+
+## Pull request review
+
+A maintainer will review each pull request. Please respond to review comments and update your branch when changes are requested. A pull request is merged only after review is complete.
+
+## Documentation
+
+If your change affects how the project is used or set up, update the documentation in the same pull request.
