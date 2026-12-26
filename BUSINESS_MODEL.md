@@ -53,3 +53,7 @@ To protect customers from lock-in under either model:
 ## Conclusion
 
 Managed SaaS is the simpler option for a campus transport operator that does not have technical staff, because the provider handles hosting and maintenance for a subscription. Open-core gives the customer more control and less lock-in, but needs more technical effort. A practical approach is to keep the core open source and offer managed hosting as the paid service, with the lock-in safeguards above written into the agreement.
+
+## Intellectual property and community trust
+
+The core code stays open source under a clear licence, so universities can inspect, use and self-host it. Paid open-core features and managed hosting are sold as services and support, not by taking the community core closed. Contributor terms, the code of conduct and public issue and pull request records keep decisions visible. This protects the project name and paid work while keeping trust with students, staff and other universities that contribute routes, corrections and code.
