@@ -28,3 +28,35 @@ A maintainer will review each pull request. Please respond to review comments an
 ## Documentation
 
 If your change affects how the project is used or set up, update the documentation in the same pull request.
+
+## Branch naming
+
+Use one branch per change, named with a type and a short description in lowercase with hyphens:
+
+- `feat/shuttle-schedule-page`
+- `fix/route-search-error`
+- `docs/update-setup-guide`
+- `chore/update-dependencies`
+
+## Commit messages
+
+Use Conventional Commits: `type(scope): short description`.
+
+Examples:
+
+- `feat(routes): add shuttle stop search`
+- `fix(schedule): correct departure time format`
+- `docs(readme): add local setup steps`
+
+Common types are `feat`, `fix`, `docs`, `style`, `refactor`, `test` and `chore`. Keep the description short, in the present tense, and explain the reason in the commit body when it is not obvious.
+
+## Pull request criteria
+
+A pull request should:
+
+- address one issue or one clear change;
+- link the related issue;
+- describe what changed and why;
+- include steps to test the change;
+- pass existing checks;
+- update documentation when behaviour or setup changes.
