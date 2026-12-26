@@ -17,3 +17,7 @@ Course: SWE311
 - [Contributing](CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Business Model](BUSINESS_MODEL.md)
+- [Security](SECURITY.md)
+- [Licence](LICENSE)
+- [Bug report template](.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Feature request template](.github/ISSUE_TEMPLATE/feature_request.yml)
