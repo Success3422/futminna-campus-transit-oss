@@ -60,3 +60,16 @@ A pull request should:
 - include steps to test the change;
 - pass existing checks;
 - update documentation when behaviour or setup changes.
+
+## Local setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Success3422/futminna-campus-transit-oss.git
+   cd futminna-campus-transit-oss
+   ```
+
+2. Open the project folder in your editor, or open it in GitHub Codespaces from the repository page.
+3. There are no dependencies to install yet, so there is no install step at this stage.
+4. When automated checks are added, run them before opening a pull request and make sure they pass.
